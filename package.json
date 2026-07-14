@@ -1,0 +1,12 @@
+{
+  "name": "lark-app-e2e",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Safe declarative end-to-end checks for Feishu/Lark apps with lark-cli",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check scripts/lark-cli.mjs && node --check scripts/run.mjs"
+  },
+  "license": "MIT"
+}

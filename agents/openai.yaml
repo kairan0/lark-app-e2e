@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lark App E2E"
+  short_description: "Run safe lark-cli end-to-end app checks"
+  default_prompt: "Run the safe Lark app end-to-end checks for this repository and summarize any failures."
